@@ -20,6 +20,13 @@
     "tu_gallery_tbpAAU": {
       "type": "tu-gallery",
       "blocks": {
+        "image_Df8c9h": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/a_mothers_anguish-terry_urban.jpg",
+            "title": "A Mother's Anguish, 2026\n48 x 60 in\nAcrylic, oil, charcoal on canvas"
+          }
+        },
         "image_giLN8k": {
           "type": "image",
           "settings": {
@@ -360,6 +367,7 @@
         }
       },
       "block_order": [
+        "image_Df8c9h",
         "image_giLN8k",
         "image_zLLVrx",
         "image_dHekNM",
