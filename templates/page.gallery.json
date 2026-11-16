@@ -20,20 +20,11 @@
     "tu_gallery_tbpAAU": {
       "type": "tu-gallery",
       "blocks": {
-        "image_yC93hW": {
+        "image_zLLVrx": {
           "type": "image",
-          "disabled": true,
           "settings": {
-            "image": "shopify://shop_images/a_real_rain_will_come_someday-_terry_urban.jpg",
-            "title": "A Real Rain Will Come Soon, 2026\nAcrylic, oil, charcoal, pastel on canvas\n48 x 60 x 1.5 in"
-          }
-        },
-        "image_RhC4eb": {
-          "type": "image",
-          "disabled": true,
-          "settings": {
-            "image": "shopify://shop_images/refuse_to_be_broken-terry_urban.jpg",
-            "title": "Refuse To Be Broken, 2026\nAcrylic, charcoal, oil, brown paper on canvas\n48 x 60 x 1.5 inches"
+            "image": "shopify://shop_images/what_would_you_have_me_do-terry_urban.jpg",
+            "title": "What Would You Have Me Do, 2026\n48 x 60 in\nAcrylic, oil , charcoal on canvas"
           }
         },
         "image_4RKMcn": {
@@ -55,6 +46,20 @@
           "settings": {
             "image": "shopify://shop_images/the_home_we_never_seen-terry_urabn.jpg",
             "title": "The Home we Never Seen, 2026\nAcrylic, charcoal on raw canvas\n48 x 60 x 1.5 in"
+          }
+        },
+        "image_yC93hW": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/a_real_rain_will_come_someday-_terry_urban.jpg",
+            "title": "A Real Rain Will Come Soon, 2026\nAcrylic, oil, charcoal, pastel on canvas\n48 x 60 x 1.5 in"
+          }
+        },
+        "image_RhC4eb": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/refuse_to_be_broken-terry_urban.jpg",
+            "title": "Refuse To Be Broken, 2026\nAcrylic, charcoal, oil, brown paper on canvas\n48 x 60 x 1.5 inches"
           }
         },
         "image_fNdCLJ": {
@@ -348,11 +353,12 @@
         }
       },
       "block_order": [
-        "image_yC93hW",
-        "image_RhC4eb",
+        "image_zLLVrx",
         "image_4RKMcn",
         "image_dHekNM",
         "image_zUfmtb",
+        "image_yC93hW",
+        "image_RhC4eb",
         "image_fNdCLJ",
         "image_kqGBtw",
         "image_Cx7kG9",
