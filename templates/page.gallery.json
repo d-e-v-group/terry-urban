@@ -20,6 +20,13 @@
     "tu_gallery_tbpAAU": {
       "type": "tu-gallery",
       "blocks": {
+        "image_giLN8k": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/the_long_way_across_the_pond-terry_urban.jpg",
+            "title": "The Long Way Across the Pond, 2026\n48 x 60 in\nAcrylic, oil, charcoal on canvas"
+          }
+        },
         "image_zLLVrx": {
           "type": "image",
           "settings": {
@@ -27,18 +34,18 @@
             "title": "What Would You Have Me Do, 2026\n48 x 60 in\nAcrylic, oil , charcoal on canvas"
           }
         },
-        "image_4RKMcn": {
-          "type": "image",
-          "settings": {
-            "image": "shopify://shop_images/peace_of_mind-terry_urban.jpg",
-            "title": "Peace of Mind, 2026\nAcrylic, charcoal on raw canvas \n48 x 60 x 1.5 in"
-          }
-        },
         "image_dHekNM": {
           "type": "image",
           "settings": {
             "image": "shopify://shop_images/a_horse_named_bucket-terry_urban.jpg",
             "title": "A Horse Named Bucket, 2026\nAcrylic, oil, charcoal on canvas\n48 x 60 x 1.5 in"
+          }
+        },
+        "image_4RKMcn": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/peace_of_mind-terry_urban.jpg",
+            "title": "Peace of Mind, 2026\nAcrylic, charcoal on raw canvas \n48 x 60 x 1.5 in"
           }
         },
         "image_zUfmtb": {
@@ -353,9 +360,10 @@
         }
       },
       "block_order": [
+        "image_giLN8k",
         "image_zLLVrx",
-        "image_4RKMcn",
         "image_dHekNM",
+        "image_4RKMcn",
         "image_zUfmtb",
         "image_yC93hW",
         "image_RhC4eb",
