@@ -430,25 +430,10 @@
               "button_label": "READ FULL INTERVIEW HERE",
               "button_link": "shopify://collections/shirts"
             }
-          },
-          "image_XDBnyR": {
-            "type": "image",
-            "disabled": true,
-            "settings": {
-              "image": "shopify://shop_images/black_and_white_hood_beach.jpg",
-              "alignment": "center center",
-              "overlay_opacity": 30,
-              "color_text": "#ffffff",
-              "text_alignment": "center",
-              "slide_heading": "HOOD BEACH",
-              "button_label": "AVAILABLE 9.25",
-              "button_link": "shopify://collections/shirts"
-            }
           }
         },
         "block_order": [
-          "image_4nBXK3",
-          "image_XDBnyR"
+          "image_4nBXK3"
         ],
         "settings": {
           "slider_height": "small",
@@ -606,8 +591,8 @@
       "1568061506981",
       "featured_row_dkEyJP",
       "featured_products_MbacfP",
-      "slideshow_CwW3TW",
       "slideshow_BfNaqD",
+      "slideshow_CwW3TW",
       "cee0a2f2-abdb-4134-8191-857e043925a1",
       "94fd4aa2-9475-4599-a7c1-e16449a62033",
       "featured_video_hMmQYH",
