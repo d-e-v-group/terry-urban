@@ -421,13 +421,13 @@
           "image_4nBXK3": {
             "type": "image",
             "settings": {
-              "image": "shopify://shop_images/035A9586.jpg",
+              "image": "shopify://shop_images/smaller_version.jpg",
               "alignment": "center center",
               "overlay_opacity": 30,
               "color_text": "#ffffff",
               "text_alignment": "center",
-              "slide_heading": "HOOD BEACH COLLECTION",
-              "button_label": "Available NOW",
+              "slide_heading": "TERRY URBAN: ART, IDENTITY & THE STORIES WE CARRY",
+              "button_label": "READ FULL INTERVIEW HERE",
               "button_link": "shopify://collections/shirts"
             }
           },
@@ -450,7 +450,6 @@
           "image_4nBXK3",
           "image_XDBnyR"
         ],
-        "disabled": true,
         "settings": {
           "slider_height": "small",
           "slider_home_auto": false,
